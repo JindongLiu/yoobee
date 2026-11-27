@@ -30,8 +30,7 @@ b= "afdsgas"
 b[0:3]
 
 
-# Class practice functions and methods
-
+# --------------------------------------------
 # Greet the User by name
 # write a python program that asks the user to type their full name (first and last). THe user may type the names in lowercase, uppercase, or ...
 

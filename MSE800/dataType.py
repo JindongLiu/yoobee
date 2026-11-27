@@ -64,10 +64,7 @@ print(my_dict.values())
 print(my_dict.items())  
 print(str(my_dict.items()))
 
- #
- Software Bug Tracking System 
-
-Requirements 
+ #  Software Bug Tracking System 
 
 # Ask the user to enter the project name, bug ID, and bug description . 
 # 1. User input
