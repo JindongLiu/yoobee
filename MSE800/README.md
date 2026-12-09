@@ -32,4 +32,4 @@ and complete weekly coding exercises.
 - git status
 - git add .
 - git commit -m "Update code"
-- git push
+- git push test
