@@ -1,5 +1,5 @@
 ###
-# Author: Jindong Liu
+# Author: Jindong Liu (第三周课后作业)
 # Date: 2026-12-05 08:36:38
 # Description: Establish a connection to your database as we practiced yesterday.
 # Create a student table with ID, name, address and age.
